@@ -1,6 +1,7 @@
 Documentation for:
 
-Talon SRX Closed-Loop / Native vs. Set Encoder Values https://www.chiefdelphi.com/t/talon-srx-closed-loop/148043/9
+> Talon SRX Closed-Loop / Native vs. Set Encoder Values https://www.chiefdelphi.com/t/talon-srx-closed-loop/148043/9
 
-Current Limiting Problems https://www.chiefdelphi.com/t/talon-srx-position-closed-loop-control/160688/5
-How to Current Limit / Current Limiting Confusion https://www.chiefdelphi.com/t/talon-srx-current-limiting-behaviour/164074/3
+> Current Limiting Problems https://www.chiefdelphi.com/t/talon-srx-position-closed-loop-control/160688/5
+
+> How to Current Limit / Current Limiting Confusion https://www.chiefdelphi.com/t/talon-srx-current-limiting-behaviour/164074/3
