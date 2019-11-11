@@ -7,3 +7,5 @@ Documentation for:
 > How to Current Limit / Current Limiting Confusion https://www.chiefdelphi.com/t/talon-srx-current-limiting-behaviour/164074/3
 
 > Incorporating PathWeaver Into Program https://wpilib.screenstepslive.com/s/currentCS/m/84338/l/1021631-integrating-path-following-into-a-robot-program
+
+> Old Pathfinder JSON File https://dev.imjac.in/maven/jaci/pathfinder/PathfinderOLD-latest.json
