@@ -5,3 +5,5 @@ Documentation for:
 > Current Limiting Problems https://www.chiefdelphi.com/t/talon-srx-position-closed-loop-control/160688/5
 
 > How to Current Limit / Current Limiting Confusion https://www.chiefdelphi.com/t/talon-srx-current-limiting-behaviour/164074/3
+
+> Incorporating PathWeaver Into Program
