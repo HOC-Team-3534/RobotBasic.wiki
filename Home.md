@@ -9,3 +9,5 @@ Documentation for:
 > Incorporating PathWeaver Into Program https://wpilib.screenstepslive.com/s/currentCS/m/84338/l/1021631-integrating-path-following-into-a-robot-program
 
 > Old Pathfinder JSON File https://dev.imjac.in/maven/jaci/pathfinder/PathfinderOLD-latest.json
+
+If ever an issue with VSCODE not finding references while writing, try finding the option " Java: Clean the Java language server workspace" and run it. It might fix the issue.
